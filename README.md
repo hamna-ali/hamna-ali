@@ -11,13 +11,24 @@
     </td>
   </tr>
 </table> -->
-<table align="center">
+<!-- <table align="center">
   <tr>
     <td align="center">
       <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=hamna-ali&show_icons=true&theme=dracula" width="420" alt="Hamna's GitHub Stats" />
     </td>
     <td align="center">
       <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=hamna-ali&layout=compact&theme=dracula" width="420" alt="Top Languages" />
+    </td>
+  </tr>
+</table> -->
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="./profile/stats.svg" width="420" alt="Hamna's GitHub Stats" />
+    </td>
+    <td align="center">
+      <img src="./profile/top-langs.svg" width="420" alt="Top Languages" />
     </td>
   </tr>
 </table>
